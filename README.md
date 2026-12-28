@@ -49,6 +49,18 @@ The Arduino:
 
 ---
 
+## ⚙️ Before You Run It
+
+Change these three settings in `Processing/processing.pde` to match your setup:
+
+- **Baud rate:** the Arduino sketch sends at `Serial.begin(9600)`, but the Processing sketch opens the port at `115200`. Both must be the same, so change `115200` to `9600` in `processing.pde`. If they don't match, the radar screen receives unreadable data.
+- **Serial port:** replace `/dev/cu.usbserial-110` with your board's port (for example `COM3` on Windows, `/dev/ttyACM0` or `/dev/ttyUSB0` on Linux).
+- **Screen size:** set `size(1540, 845)` to your screen resolution.
+
+Close the Arduino IDE's Serial Monitor before starting the Processing sketch, because only one program can use the serial port at a time.
+
+---
+
 ## 🎥 Video Demonstration
 Watch the project demo [here](https://youtube.com/shorts/Nq2yGhgC0b0?si=AfD9jan9X_aWJutV).
 
